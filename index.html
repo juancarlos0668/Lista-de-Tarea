@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Tareas</title>
+  <link rel="stylesheet" href="styles.css">
+  
+</head>
+<body>
+  <div class="contenedor">
+    <h1>📋 Mi Lista de Tareas</h1>
+    
+    <input type="text" id="tareaInput" placeholder="Escribe una tarea...">
+    <br>
+    <label for="fechaEntrega">Fecha de entrega:</label>
+    <input type="date" id="fechaEntrega">
+    <br><br>
+    <button onclick="agregarTarea()">Agregar</button>
+
+    <ul id="listaTareas"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
